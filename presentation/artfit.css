@@ -1,0 +1,187 @@
+/* @theme artfit */
+
+@charset "UTF-8";
+
+section {
+  width: 1280px;
+  height: 720px;
+  box-sizing: border-box;
+  background: #050507;
+  color: #FFFFFF;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1.25;
+  padding: 42px 62px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 58px;
+}
+
+h2 {
+  margin: 0 0 24px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #1A1028;
+  color: #EC4899;
+  font-size: 40px;
+}
+
+h3 {
+  margin: 10px 0 8px;
+  color: #FF4FD8;
+  font-size: 26px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+ul {
+  margin: 8px 0 8px 24px;
+}
+
+li {
+  margin: 9px 0;
+}
+
+strong {
+  color: #FF4FD8;
+}
+
+section::after {
+  color: #EC4899;
+  font-size: 17px;
+}
+
+section.lead {
+  text-align: center;
+  padding-top: 155px;
+}
+
+section.lead h1 {
+  color: #FFFFFF;
+  font-size: 82px;
+  letter-spacing: 7px;
+}
+
+section.lead h2 {
+  margin: 10px 0 18px;
+  border: none;
+  color: #FF4FD8;
+  font-size: 30px;
+}
+
+section.lead h3 {
+  color: #DDD5E5;
+  font-size: 27px;
+}
+
+section.lead p {
+  font-size: 24px;
+}
+
+section.lead.logos {
+  padding-top: 155px;
+}
+
+section.logos table {
+  width: 100%;
+  margin: -115px 0 20px;
+  border: none;
+  table-layout: fixed;
+}
+
+section.logos th,
+section.logos td {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+section.logos td:first-child {
+  text-align: left;
+}
+
+section.logos td:last-child {
+  text-align: right;
+}
+
+section.logos img {
+  width: auto;
+  max-width: 180px;
+  max-height: 78px;
+  height: auto;
+  object-fit: contain;
+}
+
+section.columns ul {
+  columns: 2;
+  column-gap: 55px;
+}
+
+section.columns li {
+  break-inside: avoid;
+}
+
+section.big-quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.big-quote blockquote {
+  margin: 25px 0 0;
+  border-left: 6px solid #FF4FD8;
+  border-radius: 10px;
+  background: #1A1028;
+  padding: 20px 24px;
+  color: #FFFFFF;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+blockquote {
+  margin: 20px 0;
+  border-left: 6px solid #FF4FD8;
+  border-radius: 10px;
+  background: #1A1028;
+  padding: 18px 22px;
+  color: #FFFFFF;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 21px;
+}
+
+th,
+td {
+  border: 1px solid #4A2A58;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #1A1028;
+  color: #FF4FD8;
+}
+
+td {
+  background: #0D0A12;
+}
+
+small {
+  color: #C9C1D2;
+}

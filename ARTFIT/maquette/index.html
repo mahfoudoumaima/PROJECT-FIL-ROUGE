@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARTFIT - Collection Techwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#top" aria-label="Accueil ARTFIT">
+      <span class="brand-mark">A</span>
+      <span>ARTFIT</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-menu" aria-label="Navigation principale">
+      <a class="active" href="#collection">Nouveautés</a>
+      <a href="#collection">Vestes</a>
+      <a href="#collection">Pantalons</a>
+      <a href="#collection">Hauts</a>
+    </nav>
+
+    <button class="cart-button" type="button" id="openCart">
+      <span>Panier</span>
+      <strong id="cartCount">0</strong>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Nouvelle collection · 2026</p>
+        <h1>La mode <span>en 3 dimensions.</span></h1>
+        <p class="hero-description">Découvrez des vêtements premium conçus pour bouger avec vous. Essayez chaque look avec une vue 3D interactive.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#collection">Voir la collection</a>
+          <button class="button button-outline" type="button" id="hero3D">Essayer en 3D</button>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Vêtements ARTFIT">
+        <div class="fashion-orbit orbit-one"></div>
+        <div class="fashion-orbit orbit-two"></div>
+        <div class="hero-garment">🧥</div>
+        <div class="visual-label">
+          <span>Vue 360°</span>
+          <strong>Bomber Noir</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Collection disponible</p>
+          <h2>Nos vêtements</h2>
+        </div>
+        <div class="search-box">
+          <label for="searchInput">Rechercher</label>
+          <input id="searchInput" type="search" placeholder="Nom du vêtement">
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrer les vêtements">
+        <button class="filter active" type="button" data-category="Tous">Tous</button>
+        <button class="filter" type="button" data-category="Vestes">Vestes</button>
+        <button class="filter" type="button" data-category="Pantalons">Pantalons</button>
+        <button class="filter" type="button" data-category="Hauts">Hauts</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="brand" href="#top"><span class="brand-mark">A</span><span>ARTFIT</span></a>
+      <p>Techwear moderne et expérience 3D.</p>
+    </div>
+    <div>
+      <h3>Collection</h3>
+      <a href="#collection">Vestes</a>
+      <a href="#collection">Pantalons</a>
+      <a href="#collection">Hauts</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:contact@artfit.ma">contact@artfit.ma</a>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Vue 360° interactive</p>
+          <h2 id="modalTitle">Vêtement</h2>
+        </div>
+        <button class="icon-button" type="button" id="closeModal" aria-label="Fermer">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="product-viewer">
+          <div class="viewer-garment" id="viewerGarment">🧥</div>
+          <span class="viewer-badge">Modèle 3D</span>
+        </div>
+        <div class="product-info">
+          <div>
+            <p id="modalCategory">Collection ARTFIT</p>
+            <h3 id="modalName">Bomber Cyberpunk Noir</h3>
+          </div>
+          <strong class="modal-price" id="modalPrice">1 250 MAD</strong>
+        </div>
+        <div class="options">
+          <span>Choisir une taille</span>
+          <div class="size-list">
+            <button type="button">S</button>
+            <button class="active" type="button">M</button>
+            <button type="button">L</button>
+            <button type="button">XL</button>
+          </div>
+        </div>
+      </div>
+      <button class="button button-primary modal-add" type="button" id="addToCart">Ajouter au panier</button>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Votre panier</h2>
+      <button class="icon-button" type="button" id="closeCart" aria-label="Fermer le panier">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Votre panier est vide.</p>
+    </div>
+    <div class="cart-footer">
+      <div><span>Sous-total</span><strong id="cartSubtotal">0 MAD</strong></div>
+      <button class="button button-primary" type="button">Valider la commande</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <script src="js/store.js"></script>
+</body>
+</html>

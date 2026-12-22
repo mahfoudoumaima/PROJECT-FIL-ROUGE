@@ -126,6 +126,9 @@ Faciliter le choix des vêtements, réduire l'incertitude avant l'achat et amél
 - Panier et processus de commande.
 - Gestion des produits et des catégories (admin).
 
+---
+## 5. Périmètre du projet
+
 ### Out-of-Scope — hors périmètre initial
 
 - Application mobile native.
@@ -181,6 +184,9 @@ Des plateformes avec de nombreuses références et des photos de vêtements.
 ### Entend
 Des recommandations, des avis et des conseils sur les tendances.
 
+---
+## 8. Carte d'empathie — Cliente
+
 ### Dit et fait
 Recherche, compare les styles, consulte les informations avant d'acheter.
 
@@ -210,6 +216,10 @@ Trouver facilement son style · Visualiser ses tenues · Expérience personnalis
 - Produits en double, catégories incohérentes.
 - Suppression par erreur.
 
+---
+## 9. Empathie — Administrateur / Gestionnaire
+
+
 ### Besoin principal
 
 Une interface de gestion claire et pratique, avec des opérations CRUD simples et une confirmation avant suppression.
@@ -227,7 +237,6 @@ Une interface de gestion claire et pratique, avec des opérations CRUD simples e
 | **Layla**, 24 ans | Passionnée de mode | Explorer des styles, créer des looks originaux | Manque d'outils interactifs pour tester ses idées |
 | **Gestionnaire** | Admin du catalogue | Organiser produits et catégories | Catalogue désorganisé |
 
-*Personas représentatifs, à valider avec les utilisateurs.*
 
 ---
 
@@ -299,6 +308,9 @@ Le parcours décrit les étapes entre l'arrivée sur ARTFIT et la réalisation d
 - Parcours utilisateurs.
 - Diagrammes fonctionnels.
 
+---
+## 14. Processus 2TUP
+
 ### Branche technique
 
 - Choix des technologies.
@@ -336,7 +348,7 @@ Le parcours décrit les étapes entre l'arrivée sur ARTFIT et la réalisation d
 
 ## 16. UI Kit & Identité visuelle
 
-ARTFIT adopte une identité moderne, élégante et technologique.
+ARTFIT adopte une identité moderne,interface moderne et responsive· Contrastes visuels· Mise en valeur des vêtements et des rendus 3D
 
 ### Palette de couleurs
 
@@ -349,9 +361,6 @@ ARTFIT adopte une identité moderne, élégante et technologique.
 | Or | `#D4AF37` |
 | Blanc | `#FFFFFF` |
 
-### Principes graphiques
-
-Interface moderne et responsive · Typographie claire · Composants cohérents · Contrastes visuels · Effets subtils · Mise en valeur des vêtements et des rendus 3D
 
 ---
 

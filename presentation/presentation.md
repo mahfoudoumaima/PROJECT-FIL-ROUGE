@@ -371,8 +371,6 @@ La maquette représente la première expérience de l'utilisatrice sur ARTFIT.
 6. **Produits populaires :** sélection de vêtements.
 7. **Footer :** informations et liens utiles.
 
-**Livrable :** une maquette responsive de la page d'accueil.
-*Insérer ici les captures réelles de la maquette.*
 
 ---
 
@@ -424,13 +422,10 @@ ARTFIT adopte une architecture en trois couches, avec une séparation stricte de
 - Préparation de la structure documentaire (`docs/`, `scrum/`, `sprints/`).
 - Installation et configuration de l'environnement **Laravel**.
 - Configuration de **MySQL**.
-- Création d'une première route `/hello`.
 - Création d'un premier contrôleur et d'une vue **Blade**.
-- Configuration et exécution d'un test **PHPUnit**.
+- Configuration d'un test **PHPUnit**.
 
-### Vérification
 
-Le test automatique permet de vérifier que la route `/hello` fonctionne correctement.
 
 ---
 
@@ -479,7 +474,7 @@ Le test automatique permet de vérifier que la route `/hello` fonctionne correct
 - UI Kit et maquette responsive de la page d'accueil.
 - Product Backlog initial.
 - Dépôt Git et structure documentaire initialisés.
-- Environnement Laravel / MySQL préparé, première route `/hello` testée.
+- Environnement Laravel / MySQL préparé
 
 > **Résultat :** une base solide pour construire ARTFIT.
 
@@ -499,11 +494,7 @@ Le test automatique permet de vérifier que la route `/hello` fonctionne correct
 - Cohérence de la maquette et de l'UI Kit.
 - Préparation technique.
 
-### Résultat attendu
 
-Valider les fondations du projet et obtenir les retours nécessaires avant le Sprint 1.
-
-*Procès-verbal détaillé : `sprints/pv-review-0.md`.*
 
 ---
 

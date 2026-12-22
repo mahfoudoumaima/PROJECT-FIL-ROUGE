@@ -18,7 +18,7 @@ size: 16:9
 ### Présentation du projet et des étapes de réalisation
 
 **Présenté par :** Oumaima Mahfoud
-**Encadré par :** ESSARRAJ Fouad
+**Encadré par :** ES-SARRAJ Fouad
 **Établissement :** SoliCode Tanger — OFPPT
 
 ---

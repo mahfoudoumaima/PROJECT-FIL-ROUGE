@@ -13,9 +13,6 @@ size: 16:9
 # ARTFIT
 
 ## Sprint 0 — Cadrage initial & conception
-
-### Projet Fil Rouge
-
 Plateforme de shopping mode avec visualisation 3D.
 
 Objectif : préparer le projet, comprendre les besoins des utilisateurs et concevoir une première expérience utilisateur.
@@ -71,18 +68,12 @@ Une expérience de shopping qui combine mode, personnalisation et technologie 3D
 
 # 04. Organisation du projet — Scrum
 
-## Notre méthode de travail
-
-Nous avons choisi le cadre Scrum pour organiser le développement du projet en plusieurs Sprints.
-
+## Notre méthode de travail Scrum 
 ### Les rôles
-
 - **Product Owner :** définit les besoins et priorise les fonctionnalités.
 - **Scrum Master :** facilite l'organisation et le respect de Scrum.
 - **Development Team :** analyse, conçoit, développe et teste la plateforme.
-
 ### Les événements Scrum
-
 - Sprint Planning
 - Daily Scrum
 - Sprint Review
